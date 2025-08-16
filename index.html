@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Eater&display=swap"
+      rel="stylesheet"
+    />
+    <title>Touros Negros</title>
+  </head>
+  <body>
+    <div class="conteiner">
+      <header>
+        <img src="simbolo.webp" alt="simbolo-touros-negros" />
+        <h1>Calculadora de medias</h1>
+      </header>
+      <form>
+        <input type="text" placeholder="Nome da atividade" id="NomeAtividade" />
+        <input
+          type="number"
+          placeholder="Nota"
+          id="NotaAtividade"
+          min="0"
+          max="10"
+        />
+        <button>Calcular +</button>
+      </form>
+      <table id="tabela">
+        <thead>
+          <tr>
+            <th>Nome da atividade</th>
+            <th>Nota</th>
+            <th>Aprovado?</th>
+          </tr>
+        </thead>
+        <tbody id="corpo">
+          <tr>
+            <td>teste1</td>
+            <td>1</td>
+            <td><img src="astaFeliz.jpg" alt="" /></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td>Media Final</td>
+            <td>...</td>
+            <td>...</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
